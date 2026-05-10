@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator</title>
+  <style>
+     *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#1e1e1e;
+    }
+
+    .calculator{
+      background:#2b2b2b;
+      padding:20px;
+      border-radius:15px;
+      width:320px;
+
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap:10px;
+    }
+
+    .display{
+      grid-column:1 / 5;
+      height:70px;
+      border:none;
+      outline:none;
+      background:#111;
+      color:white;
+      font-size:2rem;
+      text-align:right;
+      padding:10px;
+      border-radius:10px;
+    }
+
+    button{
+      height:60px;
+      border:none;
+      border-radius:10px;
+      font-size:1.2rem;
+      cursor:pointer;
+      background:#444;
+      color:white;
+      transition:0.2s;
+    }
+
+    button:hover{
+      background:#666;
+    }
+
+    .operator{
+      background:orange;
+    }
+
+    .operator:hover{
+      background:darkorange;
+    }
+
+    .equal{
+      background:green;
+      grid-column: span 2;
+    }
+
+    .equal:hover{
+      background:darkgreen;
+    }
+
+    .clear{
+      background:red;
+    }
+
+    .clear:hover{
+      background:darkred;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="calculator">
+
+    <input type="text" class="display" readonly>
+
+    <button class="clear">C</button>
+    <button>/</button>
+    <button>*</button>
+    <button class="operator">-</button>
+
+    <button>7</button>
+    <button>8</button>
+    <button>9</button>
+    <button class="operator">+</button>
+
+    <button>4</button>
+    <button>5</button>
+    <button>6</button>
+    <button>.</button>
+
+    <button>1</button>
+    <button>2</button>
+    <button>3</button>
+    <button>0</button>
+
+    <button class="equal">=</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
